@@ -5,7 +5,7 @@ import telebot
 from telebot import types
 
 # ==== CONFIG ====
-BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"  # <-- এখানে তোমার Telegram Bot Token বসাও
+BOT_TOKEN = "8377517487:AAEwrSmVeE0p2F6N1aPzZpkvk1in8dzGSzM"  # <-- এখানে তোমার Telegram Bot Token বসাও
 
 bot = telebot.TeleBot(BOT_TOKEN, parse_mode="HTML")
 
